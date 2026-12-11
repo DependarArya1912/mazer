@@ -1,0 +1,197 @@
+{
+  "stats": [
+    {
+      "label": "Open tasks",
+      "value": 24,
+      "change": 8.3,
+      "icon": "list-check",
+      "invert": true
+    },
+    {
+      "label": "Due this week",
+      "value": 7,
+      "change": -12.5,
+      "icon": "calendar-event",
+      "invert": true
+    },
+    {
+      "label": "Completed",
+      "value": 58,
+      "change": 15.2,
+      "icon": "check2-circle"
+    },
+    {
+      "label": "Overdue",
+      "value": 3,
+      "change": 50,
+      "icon": "exclamation-triangle",
+      "invert": true
+    }
+  ],
+  "progress": {
+    "categories": [
+      "W45",
+      "W46",
+      "W47",
+      "W48",
+      "W49",
+      "W50"
+    ],
+    "series": [
+      {
+        "name": "Created",
+        "data": [
+          14,
+          18,
+          12,
+          20,
+          16,
+          22
+        ]
+      },
+      {
+        "name": "Completed",
+        "data": [
+          10,
+          15,
+          14,
+          17,
+          19,
+          18
+        ]
+      }
+    ]
+  },
+
+  "milestones": [
+    {
+      "title": "Sprint 12 — Core API & Auth",
+      "owner": "Asha Rao",
+      "completed": 10,
+      "total": 10,
+      "progress": 100,
+      "status": "Completed",
+      "due": "2026-12-08"
+    },
+    {
+      "title": "Sprint 13 — Dashboard & Dark Mode",
+      "owner": "Dev Patel",
+      "completed": 7,
+      "total": 9,
+      "progress": 78,
+      "status": "On track",
+      "due": "2026-12-16"
+    },
+    {
+      "title": "Sprint 14 — Load Testing & Release",
+      "owner": "Kabir Shah",
+      "completed": 2,
+      "total": 6,
+      "progress": 33,
+      "status": "At risk",
+      "due": "2026-12-22"
+    }
+  ],
+  
+  "activity": [
+    {
+      "who": "Asha Rao",
+      "what": "moved Payments API to Done",
+      "when": "5 min ago"
+    },
+    {
+      "who": "Dev Patel",
+      "what": "commented on Onboarding flow",
+      "when": "40 min ago"
+    },
+    {
+      "who": "Meera Iyer",
+      "what": "created Release notes draft",
+      "when": "2 hours ago"
+    },
+    {
+      "who": "Kabir Shah",
+      "what": "blocked Load testing",
+      "when": "Yesterday"
+    },
+    {
+      "who": "Asha Rao",
+      "what": "set Dark mode audit to High",
+      "when": "Yesterday"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 101,
+      "task": "Payments API",
+      "assignee": "Asha Rao",
+      "status": "Done",
+      "priority": "High",
+      "due": "2026-12-08"
+    },
+    {
+      "id": 102,
+      "task": "Onboarding flow",
+      "assignee": "Dev Patel",
+      "status": "In progress",
+      "priority": "High",
+      "due": "2026-12-14"
+    },
+    {
+      "id": 103,
+      "task": "Release notes draft",
+      "assignee": "Meera Iyer",
+      "status": "To do",
+      "priority": "Low",
+      "due": "2026-12-18"
+    },
+    {
+      "id": 104,
+      "task": "Load testing",
+      "assignee": "Kabir Shah",
+      "status": "Blocked",
+      "priority": "Medium",
+      "due": "2026-12-12"
+    },
+    {
+      "id": 105,
+      "task": "Dark mode audit",
+      "assignee": "Asha Rao",
+      "status": "In progress",
+      "priority": "High",
+      "due": "2026-12-15"
+    },
+    {
+      "id": 106,
+      "task": "Search indexing",
+      "assignee": "Dev Patel",
+      "status": "To do",
+      "priority": "Medium",
+      "due": "2026-12-20"
+    },
+    {
+      "id": 107,
+      "task": "Invoice export",
+      "assignee": "Meera Iyer",
+      "status": "Done",
+      "priority": "Low",
+      "due": "2026-12-05"
+    },
+    {
+      "id": 108,
+      "task": "Access roles",
+      "assignee": "Kabir Shah",
+      "status": "To do",
+      "priority": "High",
+      "due": "2026-12-10"
+    },
+    {
+      "id": 109,
+      "task": "Mobile nav fixes",
+      "assignee": "Asha Rao",
+      "status": "In progress",
+      "priority": "Medium",
+      "due": "2026-12-16"
+    }
+  ]
+}

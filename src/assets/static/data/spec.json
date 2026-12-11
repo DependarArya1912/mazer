@@ -1,0 +1,67 @@
+{
+  "title": "Project tracker",
+  "sections": [
+    {
+      "id": "overview",
+      "type": "statRow",
+      "source": "stats",
+      "width": 12
+    },
+    {
+      "id": "velocity",
+      "type": "chart",
+      "title": "Tasks created vs completed",
+      "source": "progress",
+      "chartType": "area",
+      "width": 12
+    },
+    {
+      "id": "milestones",
+      "type": "milestoneList",
+      "title": "Sprint milestones",
+      "source": "milestones",
+      "width": 6
+    },
+    {
+      "id": "activity",
+      "type": "activity",
+      "title": "Recent activity",
+      "source": "activity",
+      "width": 6
+    },
+    {
+      "id": "tasks",
+      "type": "table",
+      "title": "Tasks",
+      "source": "tasks",
+      "width": 8,
+      "searchable": true,
+      "searchPlaceholder": "Search tasks",
+      "pageSize": 5,
+      "emptyText": "No tasks match your search.",
+      "columns": [
+        { "key": "id", "label": "#", "sortable": true },
+        { "key": "task", "label": "Task", "sortable": true },
+        { "key": "assignee", "label": "Assignee", "sortable": true },
+        { "key": "status", "label": "Status", "render": "badge" },
+        { "key": "priority", "label": "Priority", "render": "badge" },
+        { "key": "due", "label": "Due", "sortable": true }
+      ]
+    },
+    {
+      "id": "add-task",
+      "type": "form",
+      "title": "Add task",
+      "target": "tasks",
+      "submitLabel": "Add task",
+      "width": 4,
+      "fields": [
+        { "name": "task", "label": "Task", "type": "text", "required": true },
+        { "name": "assignee", "label": "Assignee", "type": "select", "options": ["Asha Rao", "Dev Patel", "Meera Iyer", "Kabir Shah"] },
+        { "name": "status", "label": "Status", "type": "select", "options": ["To do", "In progress", "Blocked", "Done"] },
+        { "name": "priority", "label": "Priority", "type": "select", "options": ["High", "Medium", "Low"] },
+        { "name": "due", "label": "Due date", "type": "date", "required": true }
+      ]
+    }
+  ]
+}
