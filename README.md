@@ -1,5 +1,7 @@
 ﻿# Mazer Project Tracker (JSON-Driven Dashboard)
 
+**Live Demo:** https://mazer-seven.vercel.app
+
 A customized version of the [Mazer](https://github.com/zuramai/mazer) Bootstrap 5 admin template where the whole dashboard is driven by JSON instead of hardcoded HTML. The layout lives in `spec.json`, the data in `data.json`, and a small vanilla JavaScript renderer turns both into the page.
 
 ## Screenshots
