@@ -5,10 +5,10 @@ A customized version of the [Mazer](https://github.com/zuramai/mazer) Bootstrap 
 ## Screenshots
 
 **Dashboard Overview & Velocity Chart**
-![Dashboard Overview](docs/screenshot.jpg)
+![Dashboard Overview](docs/screenshot.jpeg)
 
 **Sprint Milestones, Task Board & Live Spec Editor**
-![Dashboard Workspace](docs/screenshot-workspace.jpg)
+![Dashboard Workspace](docs/screenshot-workspace.jpeg)
 
 ## Setup
 
