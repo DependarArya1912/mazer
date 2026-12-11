@@ -1,14 +1,14 @@
-# Mazer Project Tracker (JSON-Driven Dashboard)
+﻿# Mazer Project Tracker (JSON-Driven Dashboard)
 
 A customized version of the [Mazer](https://github.com/zuramai/mazer) Bootstrap 5 admin template where the whole dashboard is driven by JSON instead of hardcoded HTML. The layout lives in `spec.json`, the data in `data.json`, and a small vanilla JavaScript renderer turns both into the page.
 
 ## Screenshots
 
 **Dashboard Overview & Velocity Chart**
-![Dashboard Overview](docs/screenshot.png)
+![Dashboard Overview](docs/screenshot.jpg)
 
 **Sprint Milestones, Task Board & Live Spec Editor**
-![Dashboard Workspace](docs/screenshot-workspace.png)
+![Dashboard Workspace](docs/screenshot-workspace.jpg)
 
 ## Setup
 
