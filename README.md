@@ -24,19 +24,18 @@ npm run preview    # http://localhost:4173
 
 ## What I Changed
 
-| File / folder | Change |
+| File / folder | What I did |
 |---|---|
-| `src/index.html` | Replaced the static dashboard with a `#jsonui-app` mount point (separate from Mazer's outer `#app` wrapper) and a collapsible Live Spec Editor (`#spec-editor-card`) |
-| `src/sidebar-items.json` | Replaced Mazer's 30+ template links with Project Workspace links (Dashboard Overview, Sprint Milestones, Task Board, Live Spec Editor) that jump to section anchors |
-| `src/assets/static/data/spec.json` | Layout spec: section IDs, order, Bootstrap widths (1 to 12), data sources, chart type, table columns and form fields |
-| `src/assets/static/data/data.json` | Data for `stats`, `progress` (chart), `milestones`, `activity` and `tasks` |
-| `src/assets/static/js/jsonui/` | The renderer: `api.js`, `dom.js`, `renderer.js`, `components.js`, `editor.js`, `main.js` (see below) |
-| `src/assets/static/css/jsonui.css` | Custom styles built on Mazer's CSS variables, so light and dark themes both work |
-| `tests/renderer.test.js` | 9 unit tests for the renderer and components |
-| `package.json` | `test` script is now `node --test tests/*.test.js`, so `npm test` skips third-party test files copied into `dist/` by the build |
-| `.npmrc` | `legacy-peer-deps=true`, so `npm install` resolves the `vite-plugin-static-copy` peer dependencies with Vite 5 |
-| `README_MAZER.md` | The original Mazer README, kept for reference |
-| `docs/` | Dashboard screenshots |
+| `src/index.html` | Swapped Mazer's demo dashboard for one mount point (`#jsonui-app`) and a collapsible spec editor |
+| `src/sidebar-items.json` | Replaced the template menu with 4 links to this dashboard's sections |
+| `spec.json` | Page layout: which components, in what order, how wide, and which data each one uses |
+| `data.json` | Stats, chart series, milestones, activity and tasks |
+| `js/jsonui/` | The renderer: data loading, DOM helper, rendering, components, editor, startup |
+| `jsonui.css` | A few styles on Mazer's CSS variables so dark mode works |
+| `tests/renderer.test.js` | 9 unit tests |
+| `package.json` | `npm test` runs only my tests, because the build copies other test files into `dist/` |
+| `.npmrc` | `legacy-peer-deps=true` to fix a peer dependency conflict during `npm install` |
+| `README_MAZER.md` | The original Mazer README |
 
 ## How It Works
 
@@ -76,7 +75,3 @@ To add a component, write a function `(spec, rows, ctx) => DOM node`, add it to 
 
 - No backend: data is saved per browser in `localStorage`.
 - Monaco needs internet on first load, otherwise the editor falls back to a textarea.
-
-## Credits
-
-Based on [Mazer](https://github.com/zuramai/mazer) by Saugi, MIT License.
